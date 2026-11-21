@@ -1,0 +1,62 @@
+.pfp {
+    width: 300px;
+    border-radius: 32px;
+}
+
+.me {
+    width: 50px;
+    float: center;
+    border-radius: 32px;
+}
+
+
+
+body {
+    text-align: center;
+    font-family: 'Google Sans';
+    background-color: #161616;
+    color: azure;
+    font-weight: 600;
+    font-size:x-large;
+}
+.hclogo {
+    width: 50px;
+    float: center;
+}
+.container {
+    max-width: 730px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.slashhc {
+    display: flex;
+    align-items: center;     /* Vertically centers the image and h2 with each other */
+    justify-content: center; /* Centers the entire image + h2 pair horizontally */
+    gap: 10px;               /* Space between the logo and the heading */
+    max-height: 100px;
+}
+
+.smallimg {
+    width: 60px;
+    float: center;
+    border-radius: 32px;
+}
+.general-title {
+    display: flex;
+    align-items: center;     /* Vertically centers the image and h2 with each other */
+    justify-content: center; /* Centers the entire image + h2 pair horizontally */
+    gap: 10px;               /* Space between the logo and the heading */
+    max-height: 100px;
+}
+
+.dividerbig {
+  border: none;
+  border-top: 3px solid rgba(247, 247, 247, 0.688); /* Subtle light line on a dark background */
+  margin: 28px 0;
+}
+
+.dividersmall {
+  border: none;
+  border-top: 1px solid rgba(247, 247, 247, 0.688); /* Subtle light line on a dark background */
+  margin: 28px 0;
+}
