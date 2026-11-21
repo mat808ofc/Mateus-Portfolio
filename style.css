@@ -1,6 +1,6 @@
 .pfp {
     width: 300px;
-    border-radius: 32px;
+    border-radius: 150px;
 }
 
 .me {
@@ -9,14 +9,16 @@
     border-radius: 32px;
 }
 
-
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     text-align: center;
     font-family: 'Google Sans';
-    background-color: #161616;
-    color: azure;
-    font-weight: 600;
+    background-color: #1B2922;
+    color: #E4FDE1;
+    font-weight: 400;
     font-size:x-large;
 }
 .hclogo {
@@ -59,4 +61,29 @@ body {
   border: none;
   border-top: 1px solid rgba(247, 247, 247, 0.688); /* Subtle light line on a dark background */
   margin: 28px 0;
+}
+
+.sectionTPbutton {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: inherit;
+}
+
+.sectionTPbutton:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.linkbtn {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: #151f1a;
+    color: inherit;
+}
+.linkbtn:hover {
+    background-color: #0D1821;
 }
