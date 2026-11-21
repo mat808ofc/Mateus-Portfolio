@@ -6,6 +6,18 @@
     </head>
     
     <body>
+        <div class="grid-bg"></div>
+
+
+        <div class="warning-backdrop" id="warningModal" role="dialog" aria-modal="true" aria-labelledby="warningTitle"> <!-- Dark overlay wrapper with ID for JS, dialog role, modal flag, and title link for accessibility -->
+            <div class="warning-box"> <!-- Centered card container holding the warning message -->
+                <h2 id="warningTitle">Uhmm..</h2> 
+                <p>⚠︎ LOTS OF TEXT!!! ⚠︎</p>
+                <button type="button" class="warning-btn" id="closeWarning">Got it</button> <!-- Button (non-submit) with ID for JS to close the modal -->
+            </div>
+        </div>
+
+
         <div class="container">
             <section id="home"></section>
             <img
@@ -16,8 +28,9 @@
 
 
             <nav>
-                <a href="#hackclub" class="sectionTPbutton">/hackclub</a>
-                <a href="#events" class="sectionTPbutton">/hackclub-events</a>
+                <a href="#hackclub" class="linkbtn">/hackclub</a>
+                <a href="#events" class="linkbtn">/hackclub-events</a>
+                <a href="mylife.html" class="linkbtn">/my-life</a>
             </nav>
 
 
@@ -95,7 +108,7 @@
             <hr class="dividerbig" />
 
             <nav>
-                <a href="#home" class="sectionTPbutton">Bouce Back!</a>
+                <a href="#home" class="linkbtn">Bouce Back!</a>
             </nav>
 
 
@@ -127,6 +140,7 @@
             <a href="https://mat808.itch.io/bouncing-down" class="linkbtn">Play it here!</a>
             <hr class="dividerbig" />
         </div>
+        <script src="script.js"></script>
     </body>
 </html>
 

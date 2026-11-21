@@ -14,10 +14,9 @@ html {
 }
 
 body {
-    text-align: center;
     font-family: 'Google Sans';
-    background-color: #1B2922;
-    color: #E4FDE1;
+    background-color: #0d1b2a;
+    color: azure;
     font-weight: 400;
     font-size:x-large;
 }
@@ -26,6 +25,7 @@ body {
     float: center;
 }
 .container {
+    text-align: center;
     max-width: 730px;
     margin: 0 auto;
     padding: 40px 20px;
@@ -63,27 +63,150 @@ body {
   margin: 28px 0;
 }
 
-.sectionTPbutton {
-    display: inline-block;
-    padding: 8px 14px;
-    border-radius: 8px;
-    text-decoration: none;
-    background-color: rgba(255, 255, 255, 0.1);
-    color: inherit;
-}
-
-.sectionTPbutton:hover {
-    background-color: rgba(255, 255, 255, 0.2);
-}
 
 .linkbtn {
     display: inline-block;
     padding: 8px 14px;
     border-radius: 8px;
     text-decoration: none;
-    background-color: #151f1a;
+    background-color: #12273e;
     color: inherit;
 }
 .linkbtn:hover {
-    background-color: #0D1821;
+    background-color: #496174;
+}
+
+.grid-bg {
+    position: fixed; /* Locks the layer to the browser window so it stays put when scroll */
+    inset: 0; /*stretches it to all 4 edges */
+    z-index: -10000000000;   /* Stays behind all the content */
+    pointer-events: none;   /* Lets clicks pass straight through to links */
+
+    /* square pattern */
+    background:
+        linear-gradient(to right, rgba(255, 255, 255, 0.12) 1px, transparent 2px), /* Draws a 2px vertical line going left-to-right, then transparent */
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 1px, transparent 2px);/* Draws a 2px horizontal line going top-to-bottom, then transparent */
+    background-size: 40px 40px;  /* Repeats each gradient tile every 40px horizontally and 40px vertically */
+
+
+    /* Reveal only around the cursor position */
+    -webkit-mask-image: radial-gradient( /* Safari/Chrome prefix for a circular mask revealing the grid */
+        100px circle at var(--x, -500px) var(--y, -500px),  /* 220px radius circle centered at JS variables --x and --y (off-screen at -500px initially) */
+        black 20%, /* visibility at the center of the circle */
+        transparent 150% /* Fades out to invisible by 80% of the way to the edge */
+    );
+
+
+    mask-image: radial-gradient(/* Standard CSS mask property matching the one above for other browsers */
+    220px circle at var(--x, -500px) var(--y, -500px), /* Same 220px spotlight circle tracking --x and --y */
+    black 0%, /* Solid mask at the center so grid lines show */
+    transparent 80% /* Smooth fade-out around the edges of the spotlight */
+  );
+}
+
+/*MYLIFE*/
+
+.backhome {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: #12273e;
+    color: inherit;
+
+}
+
+
+
+.general-title_left {
+    display: flex;
+    align-items: center;     /* Vertically centers the image and h2 with each other */
+    justify-content: left; /* Centers the entire image + h2 pair horizontally */
+    gap: 20px;               /* Space between the logo and the heading */
+    max-height: 95px;
+}
+
+.topbtn {
+    display: flex;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: #12273e;
+    color: inherit;
+    
+}
+
+.topbtncontainer {
+    display: flex;
+    align-items: center;
+    gap: 478px; /* Space between the two buttons */
+    max-width: 730px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    margin-bottom: 0; 
+    padding-bottom: 0px;
+}
+
+.containertopleft {
+    max-width: 730px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    margin-top: 0; 
+    padding-top: 0px;
+    margin-bottom: 0; 
+    padding-bottom: 0px;
+}
+
+.container_mylife {
+    text-align: center;
+    max-width: 730px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    padding-top: 0px;
+}
+
+
+
+
+.warning-backdrop {  /* Targets the full-screen overlay behind the warning box */
+  position: fixed; /* Fixes the backdrop to the viewport so it stays in place on scroll */
+  inset: 0;  
+  z-index: 1000;
+  display: none;                 /* Hidden by default; JS turns it on */
+  align-items: center;     /* Vertically centers .warning-box when display becomes flex */
+  justify-content: center;  /* Horizontally centers .warning-box when display becomes flex */
+  padding: 16px;        /* Adds breathing room on small screens so the box doesn't touch edges */
+  background-color: rgba(0, 0, 0, 0.7);    /* Semi-transparent black backdrop to dim the page behind it */
+}
+
+.warning-backdrop.is-open { /* Applies when JS adds the "is-open" class to .warning-backdrop */
+  display: flex; /* Switches visibility from none to flex so the modal appears centered */
+}
+
+.warning-box {  /* Targets the warning card itself */
+  max-width: 400px; 
+  width: 100%;  /* Lets the card shrink to fit narrow viewports */
+  padding: 24px;   /* Adds inner spacing around the heading, text, and button */
+  border-radius: 12px;  
+  background-color: #202751;
+  border: 1px solid rgba(255, 255, 255, 0.16); /* Subtle light border to separate the card from the backdrop */
+  color: inherit;  /* Inherits text color from parent/body styles */
+}
+
+.warning-box h2 { /* Targets the heading inside the warning box */
+  margin-top: 0;  /* Removes default top margin so spacing at the top of the card stays clean */
+}
+
+.warning-btn { /* Targets the dismiss button inside the warning box */
+  margin-top: 12px; /* Adds vertical space above the button below the paragraph */
+  padding: 8px 16px;  /* Adds internal horizontal and vertical padding inside the button */
+  border: none; /* Removes default browser border */
+  border-radius: 8px; 
+  background-color: rgba(255, 255, 255, 0.14);
+  color: inherit;
+  cursor: pointer; /* Changes cursor to a pointer hand on hover */
+}
+
+.warning-btn:hover {
+  background-color: rgba(255, 255, 255, 0.24);
 }
