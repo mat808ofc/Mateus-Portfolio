@@ -210,3 +210,94 @@ body {
 .warning-btn:hover {
   background-color: rgba(255, 255, 255, 0.24);
 }
+
+
+
+
+[hidden] {
+  display: none !important;
+}
+
+
+
+.warning-backdropsecret {  /* Targets the full-screen overlay behind the warning box */
+  position: fixed; /* Fixes the backdrop to the viewport so it stays in place on scroll */
+  inset: 0;  
+  z-index: 1000;
+  display: none;                 /* Hidden by default; JS turns it on */
+  align-items: center;     /* Vertically centers .warning-box when display becomes flex */
+  justify-content: center;  /* Horizontally centers .warning-box when display becomes flex */
+  padding: 16px;        /* Adds breathing room on small screens so the box doesn't touch edges */
+  background-color: rgba(0, 0, 0, 0.355);    /* Semi-transparent black backdrop to dim the page behind it */
+}
+
+.warning-backdropsecret.is-open { /* Applies when JS adds the "is-open" class to .warning-backdrop */
+  display: flex; /* Switches visibility from none to flex so the modal appears centered */
+}
+
+.warning-boxsecret {  /* Targets the warning card itself */
+  max-width: 400px; 
+  width: 100%;  /* Lets the card shrink to fit narrow viewports */
+  padding: 24px;   /* Adds inner spacing around the heading, text, and button */
+  border-radius: 12px;  
+  background-color: #202751;
+  border: 1px solid rgba(255, 255, 255, 0.16); /* Subtle light border to separate the card from the backdrop */
+  color: inherit;  /* Inherits text color from parent/body styles */
+  padding-top: 24px;
+  padding-bottom: 0px;
+}
+
+.warning-boxsecret h2 { /* Targets the heading inside the warning box */
+  margin-top: 0;  /* Removes default top margin so spacing at the top of the card stays clean */
+}
+
+.warning-btnsecret { /* Targets the dismiss button inside the warning box */
+  margin-top: 12px; /* Adds vertical space above the button below the paragraph */
+  padding: 8px 16px;  /* Adds internal horizontal and vertical padding inside the button */
+  border: none; /* Removes default browser border */
+  border-radius: 8px; 
+  background-color: rgba(255, 255, 255, 0.14);
+  color: inherit;
+  cursor: pointer; /* Changes cursor to a pointer hand on hover */
+}
+
+.warning-btnsecret:hover {
+  background-color: rgba(255, 255, 255, 0.24);
+}
+
+
+#codeInput {
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+#codeInput::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+#codeInput:focus {
+  border-color: #8ab4f8;
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+
+.gobacksecret {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: #202751;
+    color: inherit;
+    
+}
+
+.gobacksecret:hover {
+    background-color: rgba(255, 255, 255, 0.24);
+}
