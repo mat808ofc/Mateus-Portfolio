@@ -71,6 +71,7 @@ body {
     text-decoration: none;
     background-color: #12273e;
     color: inherit;
+    margin-top: 6px;
 }
 .linkbtn:hover {
     background-color: #496174;
@@ -309,6 +310,7 @@ body {
   background-color: #12273e;
   margin: 0 auto;
   padding: 1px 0px;
+  margin-top: 20px;
 }
 
 
@@ -322,4 +324,43 @@ body {
   padding: 40px 20px;
   margin-bottom: 0; 
   padding-bottom: 0px;
+}
+
+
+
+
+.linkbtns {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: #12273e;
+    color: inherit;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    margin-right: 4px;
+    margin-left: 4px;
+    font-size: medium;
+}
+.linkbtns:hover {
+    background-color: #496174;
+}
+
+
+.container_wrongbtn {
+    text-align: center;
+    max-width: 730px;
+    margin: 0 auto;
+    margin-top: 200px;
+    padding: 40px 20px;
+    padding-top: 0px;
+}
+
+video {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
 }
