@@ -43,6 +43,20 @@ body {
     float: center;
     border-radius: 32px;
 }
+
+
+.curiosity {
+    width: 100px;
+    float: center;
+    margin-right: -40px;
+}
+
+.bigimg {
+  width: 720px;
+  float: center;
+  margin-bottom: -30px;
+}
+
 .general-title {
     display: flex;
     align-items: center;     /* Vertically centers the image and h2 with each other */
