@@ -30,6 +30,16 @@ body {
     margin: 0 auto;
     padding: 40px 20px;
 }
+
+.containerlanguage {
+  text-align: center;
+  max-width: 730px;
+  margin: 0 auto;
+  padding-top: 2px;
+  padding-bottom: 0px;
+}
+
+
 .slashhc {
     display: flex;
     align-items: center;     /* Vertically centers the image and h2 with each other */
